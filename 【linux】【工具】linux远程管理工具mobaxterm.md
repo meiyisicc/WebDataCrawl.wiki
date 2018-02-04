@@ -1,0 +1,3 @@
+常常会用到一些远程管理工具，登录linux服务器。有putty,xshell等工具。
+
+无意间了解到mobaxterm这个工具，就可以管理linux的远程连接还和可以管理RDP。支持sftp协议等多种处理方式。也可以结合vim在linux上编写代码，最重要的是可以从中保活session，是比较好用的一个工具。
